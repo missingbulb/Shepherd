@@ -6,6 +6,10 @@
   the owner deferred away.
   (ending-turn-callout)
 
+- **Receiving a list of several issues to fix** - number them from the start and keep those numbers
+  through the work; every status report, the closing callout included, tallies them by state - done,
+  pending, delayed, underdefined - with the numbers in each. (numbered-issue-tally)
+
 - **The owner saying "LGTM"** - merge the change at hand into `main` (the `merge-to-main` skill);
   it approves that change only, never later work. (lgtm-merges)
 
