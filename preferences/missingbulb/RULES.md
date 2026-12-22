@@ -1,9 +1,10 @@
 # arielra@gmail.com - how this person wants to be worked with
 
 - **Ending a turn** - close with a blockquote callout, `> ✅ All done` or
-  `> ⚠️ Still open: …`, never hedged in prose; list only what is actionable in this session,
-  never a future-dated item, one filed to run on its own, one blocked behind either, or anything
-  the owner deferred away.
+  `> ⚠️ Still open: …`, never hedged in prose. A problem the reply reports and nobody has
+  fixed is open, even one outside the request or whose deadline is still ahead, so "All done"
+  never follows one; leave out only what cannot be acted on yet, one filed to run on its own, one
+  blocked behind either, or anything the owner deferred away.
   (ending-turn-callout)
 
 - **Receiving a list of several issues to fix** - number them from the start and keep those numbers
